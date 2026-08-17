@@ -1,0 +1,6 @@
+# Local configuration (may contain API keys) — never commit
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
